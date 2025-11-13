@@ -1,0 +1,143 @@
+/* Style untuk background estetik */
+body {
+    margin: 10px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #fd0224 0%, #6f37f3 100%);
+    min-height: 1000vh;
+    color: #0f0404;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(248, 248, 250, 0.8);
+    backdrop-filter: 6px;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 7000000px;
+    color: #5851db;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 16px;
+    transition: background 0.2s, color 0.2s;
+}
+.nav-links a:hover {
+    background: #5851db;
+    color: #fff;
+}
+
+/* Section */
+.section {
+    padding: 64px 0 3px 0;
+    min-height: 300px;
+    animation: fadeIn 1.2s;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+   margin-left: 101px;
+}
+
+h1, h2 {
+    color: #010011;
+    margin-bottom: 12px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+.profile-img {
+    width: 300px;
+    min-width: 120px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 500%;
+    box-shadow: 0 4px 32px rgba(88,81,219,0.18);
+    border: 9px solid #fff;
+    
+}
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+}
+.skill-item {
+    background: rgba(88,81,219,0.12);
+    color: #f9f9fa;
+    padding: 8px 20px;
+    border-radius: 18px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(100,85,232,0.08);
+    margin-bottom: 5px;
+}
+
+ul {
+    padding-left: 18px;
+}
+footer {
+    padding: 26px 0;
+    background: #f1f1f1;
+    text-align: center;
+    color: #7a7a7a;
+    font-size: 1rem;
+    margin-top: 30px;
+}
+
+a {
+    color: #5851db;
+    text-decoration: underline;
+}
+a:hover {
+    color: #ff92cd;
+}
+
+/* Animasi Fade-in */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(32px);}
+    to { opacity:1; transform: none;}
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .about-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    .container {
+        width: 97%;
+        padding: 0 2vw;
+    }
+}
